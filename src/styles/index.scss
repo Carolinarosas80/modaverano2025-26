@@ -1,0 +1,117 @@
+// Variables
+$primary-color: #bfe7f5;
+$secondary-color: #87a9ab;
+$text-color: #333;
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: $secondary-color;
+  color: $text-color;
+}
+
+.page {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: auto;
+
+  h1 {
+    font-size: 2.5rem;
+    color: $text-color;
+  }
+
+  p {
+    font-size: 1.2rem;
+  }
+}
+
+.home {
+  .hero {
+    text-align: center;
+
+    img {
+      width: 100%;
+      max-width: 600px;
+      margin: 1.5rem 0;
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+
+    .btn-lookbook {
+      background-color: #333;
+      color: white;
+      padding: 0.8rem 1.5rem;
+      border-radius: 6px;
+      font-size: 1.1rem;
+      font-weight: bold;
+      text-decoration: none;
+      transition: background-color 0.3s;
+
+      &:hover {
+        background-color: rgb(127, 41, 239);
+      }
+    }
+  }
+
+  .galeria {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+
+    .card {
+      background: white;
+      border-radius: 10px;
+      overflow: hidden;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+
+      img {
+        width: 100%;
+        height: 220px;
+        object-fit: cover;
+      }
+
+      h3 {
+        padding: 1rem;
+        color: $primary-color;
+      }
+    }
+  }
+
+.donde-comprar {
+  h1 {
+    font-size: 2.2rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .zona {
+    margin-bottom: 3rem;
+
+    h2 {
+      margin-top: 2rem;
+      font-size: 1.5rem;
+      color: #222;
+    }
+
+    ul {
+      padding-left: 1.5rem;
+      margin-bottom: 1rem;
+
+      li {
+        margin-bottom: 0.4rem;
+        font-size: 1.1rem;
+
+        strong {
+          color: #000;
+        }
+      }
+    }
+
+    iframe {
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+  }
+}
+}
